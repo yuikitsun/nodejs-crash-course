@@ -1,0 +1,15 @@
+{
+  "name": "nodejs-crash-2025",
+  "version": "1.0.0",
+  "description": "Node.js crash course code",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuikitsun/nodejs-crash-course.git"
+  },
+  "author": "Nazrin Aliyeva",
+  "license": "MIT"
+}
