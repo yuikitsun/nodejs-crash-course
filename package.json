@@ -3,13 +3,17 @@
   "version": "1.0.0",
   "description": "Node.js crash course code",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "nodemon --env-file=.env server.js"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/yuikitsun/nodejs-crash-course.git"
   },
   "author": "Nazrin Aliyeva",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
 }
